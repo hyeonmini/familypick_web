@@ -1,7 +1,7 @@
 # FamilyPick 웹 — AGENTS.md
 
-프로젝트 ID: `familypick-web`. 공개 저장소이고, `main` 브랜치의 모든 파일이 그대로 웹에 공개된다(이 파일 포함).
-내부 문서를 두지 않는다.
+프로젝트 ID: `familypick-web`. 공개 저장소이고, `main` 브랜치의 파일이 웹에 공개된다. 내부 문서를 두지 않는다.
+이 파일만 `_config.yml`에서 제외했다. `.nojekyll`을 다시 넣으면 제외가 풀린다.
 
 ## 빌드
 ```bash
